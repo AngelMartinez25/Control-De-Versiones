@@ -1,2 +1,4 @@
-# Control-De-Versiones
-Trabajos de GIT HUB
+# Algoritmos-pseint-lab
+Coleccion de algoritmos de la clase de ingenieria
+Angel Antonio Martinez Quezada.
+Primer año, Grupo 02
